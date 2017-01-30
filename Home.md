@@ -15,16 +15,16 @@ The launch file runs a gazebo simulation with a Jackal Robot in the provided wor
 ### Installation and Usage
 To run and use the package contained in this repository follow the directions as follows. After cloning the repository, make the package:
 
-'cd <your directory>/barnyard_birthday/lab_three_ws'
-'catkin_make'
+`cd <your directory>/barnyard_birthday/lab_three_ws`
+`catkin_make`
 
 Then source the setup file:
 
-'source ./devel/setup.bash'
+`source ./devel/setup.bash`
 
 Finally to launch the package:
 
-'roslaunch jackal_map lab_three_rviz.launch config:=front_laser'
+`roslaunch jackal_map lab_three_rviz.launch config:=front_laser`
 
 As described in the previous section this will launch the simulation, the exploration algorithm, the required nodes for capturing the map. When the exploration algorithm terminates after 10 minutes the map is saved in the scripts directory.
 
