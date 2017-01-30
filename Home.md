@@ -16,6 +16,7 @@ The launch file runs a gazebo simulation with a Jackal Robot in the provided wor
 To run and use the package contained in this repository follow the directions as follows. After cloning the repository, make the package:
 
 `cd <your directory>/barnyard_birthday/lab_three_ws`
+
 `catkin_make`
 
 Then source the setup file:
